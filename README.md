@@ -9,3 +9,4 @@ I build REST services with Spring Boot, write the SQL behind them, and keep the 
 ## Projects
 
 - **[vessel-visit-api](https://github.com/mostafashabaniti-QA-Dev/vessel-visit-api)**: Spring Boot REST API for scheduling vessel visits at a port, with full CRUD, bean validation, a global error handler, an in-memory H2 database, and 13 JUnit MockMvc tests.
+- **[qa-automation-suite](https://github.com/mostafashabaniti-QA-Dev/qa-automation-suite)**: RestAssured API tests, a Selenium UI test and a JMeter load plan, all run against local fixtures.
