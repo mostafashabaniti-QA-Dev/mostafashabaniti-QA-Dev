@@ -10,3 +10,4 @@ I build REST services with Spring Boot, write the SQL behind them, and keep the 
 
 - **[vessel-visit-api](https://github.com/mostafashabaniti-QA-Dev/vessel-visit-api)**: Spring Boot REST API for scheduling vessel visits at a port, with full CRUD, bean validation, a global error handler, an in-memory H2 database, and 13 JUnit MockMvc tests.
 - **[qa-automation-suite](https://github.com/mostafashabaniti-QA-Dev/qa-automation-suite)**: RestAssured API tests, a Selenium UI test and a JMeter load plan, all run against local fixtures.
+- **[civil-court-case-api](https://github.com/mostafashabaniti-QA-Dev/civil-court-case-api)**: Secure REST API for civil court case files with Spring Boot 3, JWT auth, four roles enforced with method security, and an audit trail.
